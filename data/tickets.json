@@ -1,0 +1,16 @@
+[
+    {
+        "ticket_id": "64b6b6d1",
+        "question": "What is the refund policy?",
+        "answer": "Refund Policy: We provide a full refund within 7 days of purchase if service issues occur.",
+        "status": "Open",
+        "created_at": "2025-11-29 11:36:18"
+    },
+    {
+        "ticket_id": "66029fbf",
+        "question": "Can I get a refund if I face issues?",
+        "answer": "Refund Policy: We provide a full refund within 7 days of purchase if service issues occur.",
+        "status": "Open",
+        "created_at": "2025-11-29 11:36:30"
+    }
+]

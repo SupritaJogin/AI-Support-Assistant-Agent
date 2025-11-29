@@ -1,0 +1,3 @@
+TicketID,Timestamp,User,Question,Answer,Status
+1325a811,2025-11-29 11:01:49,customer,What is the refund policy?,Refund Policy: We provide a full refund within 7 days of purchase if service issues occur.,OPEN
+e59e73b3,2025-11-29 11:02:04,customer,Can I get a refund if I face issues?,Refund Policy: We provide a full refund within 7 days of purchase if service issues occur.,OPEN

@@ -1,0 +1,8 @@
+streamlit
+langchain
+openai
+chromadb
+pdfplumber
+pandas
+python-dotenv
+tiktoken
