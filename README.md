@@ -80,5 +80,89 @@ To build a real-time AI Support Helpdesk system that automates FAQ responses and
 
 
 
+\## 🌐 Deployment
+
+
+
+The app is deployed on Streamlit Cloud and can be accessed here:
+
+
+
+\[AI Support Assistant Demo](https://ai-support-assistant-agent-2kbp8ktiuvwuzsocfcdfv5.streamlit.app/)
+
+
+
+---
+
+
+
+\## 🧪 Testing
+
+
+
+After deployment, test the app:
+
+
+
+1\. \*\*Chatbot\*\* – Ask questions such as:  
+
+&nbsp;  - "Can I track my order?"  
+
+&nbsp;  - "What is the refund policy?"  
+
+&nbsp;  - "How do I reset my password?"  
+
+
+
+2\. \*\*Ticket Creation\*\* – Submit example tickets:  
+
+&nbsp;  - "My order hasn’t arrived."  
+
+&nbsp;  - "I received the wrong product."  
+
+
+
+3\. \*\*UI Responsiveness\*\* – Ensure all buttons, chat input, and outputs work properly.
+
+
+
+---
+
+
+
+\## 🚀 Future Improvements
+
+
+
+\- 🔹 LLM-powered RAG model (PDF/FAQ embeddings)  
+
+\- 🔹 Google Sheets / Firebase storage for tickets  
+
+\- 🔹 Email / WhatsApp ticket notifications  
+
+\- 🔹 Multi-language support  
+
+\- 🔹 Voice query support  
+
+
+
+---
+
+
+
+\## 👩‍💻 Developer
+
+
+
+\*\*Suprita Jogin\*\*  
+
+AI Agent Development Challenge — Rooman Technologies  
+
+
+
+---
+
+
+
 
 
